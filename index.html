@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barcelona curiosa</title>
+<meta name="claude:search" content="Guía de Barcelona hecha por una local para una recién llegada: Navidad catalana, sitios por barrios filtrables entre turísticos que valen la pena y planes de locales, cotilleos de famosos, comida, cine y teatro, frases de supervivencia y un quiz. Mezcla castellano, catalán e inglés con palabras que se traducen al tocarlas. Estilo póster con baldosas de panot de flor animadas en verde y azul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7ef,#10181a);--ink:light-dark(#14323f,#eef0f2);--soft:light-dark(#4f6670,#a9b8bf);--blue:#5aaee0;--blue2:light-dark(#1f7bbd,#6fb8e8);--green:#7ccc3c;--deep:#1f8a4c;--cream:#fbf7ef;--card:light-dark(#fff,#18232a);--line:light-dark(#e4dfd6,#2b3a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,6vw,46px);margin-bottom:22px}
+h3{font-size:18px;margin-bottom:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.en{display:block;font:italic 400 15px/1.3 Inter,sans-serif;opacity:.75;margin-top:8px}
+.ca{font:inherit;color:inherit;background:none;border:0;padding:0;border-bottom:2px dashed var(--green);cursor:pointer;position:relative;font-weight:600}
+.ca:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.ca.show::after{content:attr(data-en);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);background:#14323f;color:#fff;font:600 13px/1.3 Inter,sans-serif;padding:6px 10px;border-radius:8px;width:max-content;max-width:200px;white-space:normal;text-align:center;z-index:5}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--cream);position:relative;overflow:hidden;min-height:min(92vh,720px);display:grid;align-items:end}
+.floor{position:absolute;inset:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));grid-auto-rows:92px;background:#fbf7ef}
+.floor svg{width:100%;height:100%;display:block;animation:pop .7s backwards}
+.floor svg .pet{transform-origin:50px 50px;animation:spin 18s linear infinite}
+@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-20deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .wrap{position:relative;width:100%;padding-block:40px}
+.box{background:#fff;color:#14323f;border-radius:18px;padding:18px 20px;max-width:360px;box-shadow:0 20px 60px rgba(20,50,63,.25);border:6px solid var(--blue)}
+.hi{display:inline-block;background:var(--green);color:#10331f;font-weight:600;padding:6px 12px;border-radius:999px;font-size:14px}
+.hero h1{font-size:clamp(30px,7vw,38px);margin:10px 0 8px}
+.hero p{margin:0;color:#3a5560;font-size:15px}
+.hint{font-size:14px;margin-top:12px!important;color:#1f8a4c!important;font-weight:600}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.jump a{font-size:14px;font-weight:600;color:#14323f;text-decoration:none;background:#eaf5fc;border-radius:999px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{background:var(--green);outline:none}
+</style>
+<header class="hero" id="top">
+  <div class="floor" id="floor" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="box">
+      <span class="hi">Regal de l'amic invisible</span>
+      <h1>Barcelona en 5 minuts</h1>
+      <p id="intro"></p>
+      <p class="hint">Tap the underlined words → English</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.fast{padding:44px 0}
+.mins{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.min{background:var(--card);border:2px solid var(--blue);border-radius:18px;padding:16px 18px;text-decoration:none;color:var(--ink);display:block;transition:transform .2s}
+.min:nth-child(even){border-color:var(--green)}
+.min:hover,.min:focus-visible{transform:translateY(-3px);outline:none}
+.min small{font-weight:700;color:var(--deep);font-size:13px}
+.min b{font-family:Syne,sans-serif;font-size:19px;display:block;margin:4px 0 6px}
+.min p{margin:0;font-size:14px;color:var(--soft)}
+</style>
+<section class="fast" id="rapid">
+  <div class="wrap reveal">
+    <h2>BCN en 5 minuts<span class="en">No time? Read just this</span></h2>
+    <div class="mins">
+      <a class="min" href="#nadal"><small>Minut 1</small><b>Nadal</b><p>Tió, caganer, canelones el 26 y uvas en Montjuïc.</p></a>
+      <a class="min" href="#panot"><small>Bonus</small><b>El panot</b><p>Las baldosas de tu libreta, y dónde encontrar cada una.</p></a>
+      <a class="min" href="#llocs"><small>Minut 2</small><b>Imprescindibles</b><p>Sagrada Família, Santa Maria del Mar, Passeig de Gràcia, Búnquers.</p></a>
+      <a class="min" href="#llocs"><small>Minut 3</small><b>Tips</b><p>Las Arenas gratis, terraza del Novotel, vermut en el Sopena, bravas en La Esquinica.</p></a>
+      <a class="min" href="#menjar"><small>Minut 4</small><b>Menjar</b><p>Pa amb tomàquet, bomba, calçots, crema catalana y cava.</p></a>
+      <a class="min" href="#frases"><small>Minut 5</small><b>Frases</b><p>Bon dia, merci, som-hi! Y a explorar Gràcia.</p></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.xmas{background:var(--deep);color:#fff}
+.xg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.xg div{background:rgba(255,255,255,.12);border-radius:18px;padding:20px}
+.xg p{margin:0;color:#e4f6e8;font-size:15px}
+.big{font-family:Syne,sans-serif;font-size:16px;color:#b5ec8a;display:block;margin-bottom:6px;font-weight:700}
+.xmas .ca{border-color:#b5ec8a}
+.sub{font-size:28px;margin:40px 0 16px}
+.days{display:grid;gap:8px}
+.day{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:start;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 16px}
+.day b{font-family:Syne,sans-serif;color:#b5ec8a}
+.day span{color:#e4f6e8;font-size:15px}
+@media(max-width:500px){.day{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="xmas" id="nadal">
+  <div class="wrap reveal">
+    <h2>Nadal a la catalana<span class="en">Christmas, Catalan style</span></h2>
+    <div class="xg" id="xmas"></div>
+    <h3 class="sub">Què es menja per Nadal?<span class="en">What we eat over Christmas</span></h3>
+    <div class="days" id="days"></div>
+  </div>
+</section>
+
+<style>
+.pan{background:var(--cream);color:#14323f}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+.pt{background:#fff;border-radius:18px;padding:16px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start;border:1px solid #e4dfd6}
+.pt svg{width:72px;height:72px;border-radius:8px}
+.pt b{font-family:Syne,sans-serif;font-size:17px;display:block;margin-bottom:4px}
+.pt p{margin:0;font-size:15px;color:#3a5560}
+.lead{max-width:68ch;margin:0 0 22px;font-size:17px;color:#3a5560}
+</style>
+<section class="pan" id="panot">
+  <div class="wrap reveal">
+    <h2>Sota els teus peus<span class="en">The panot: Barcelona's pavement, and your notebook</span></h2>
+    <p class="lead" id="panlead"></p>
+    <div class="pg" id="pg"></div>
+  </div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;position:sticky;top:0;z-index:4;background:var(--bg);padding:10px 0}
+.filters button{font:600 15px Inter,sans-serif;border:2px solid var(--blue2);background:transparent;color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--blue2);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.zone{margin-top:12px;border-bottom:2px dotted var(--line)}
+.zone summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;min-height:56px}
+.zone summary::-webkit-details-marker{display:none}
+.zone summary::after{content:'+';font:800 26px Syne,sans-serif;color:var(--blue2);transition:transform .2s}
+.more summary::after{content:'+';font:800 20px Syne,sans-serif;color:#1f8a4c;transition:transform .2s}
+.zone[open] summary::after,.more[open] summary::after{transform:rotate(45deg)}
+.zone summary h3{margin:0}
+.zone .n{margin-left:auto;font-size:14px;color:var(--soft)}
+.zone .cards{padding-bottom:20px}
+.zone summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.zone h3{font-size:24px;display:flex;align-items:center;gap:10px}
+.zone h3::before{content:"";width:22px;height:22px;border-radius:6px;background:var(--green);box-shadow:inset 0 0 0 5px var(--blue);flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:transform .2s}
+.pl:hover{transform:translateY(-2px) rotate(-.3deg)}
+.pl b{font-family:Syne,sans-serif;font-size:17px;display:block;margin-bottom:4px}
+.pl p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;margin-bottom:8px}
+.tag.g{background:#dcefff;color:#155f93}.tag.l{background:#e1f5d1;color:#1d6b35}.tag.s{background:#14323f;color:#b5ec8a}
+.zone[hidden],.pl[hidden]{display:none}
+.go{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--blue2);text-decoration:none;padding:6px 0;min-height:32px}
+.go:hover,.go:focus-visible{text-decoration:underline}
+.goss .go{color:#1f7bbd}
+</style>
+<section id="llocs">
+  <div class="wrap reveal">
+    <h2>Llocs, barri a barri<span class="en">Tap a neighbourhood to open it</span></h2>
+    <div class="filters" role="group" aria-label="Filtrar sitios">
+      <button type="button" data-f="all" aria-pressed="true">Tot</button>
+      <button type="button" data-f="g" aria-pressed="false">Guiri, però val la pena</button>
+      <button type="button" data-f="l" aria-pressed="false">Tips locals</button>
+    </div>
+    <div id="zones"></div>
+  </div>
+</section>
+
+<style>
+.goss{background:var(--blue);color:#0f2f42}
+.goss .xg div{background:#fff;color:#14323f}
+.goss .xg p{color:#3a5560}
+.goss .big{color:#1f8a4c}
+</style>
+<section class="goss" id="tafaneries">
+  <div class="wrap reveal">
+    <h2>Tafaneries <span style="font-size:.55em;opacity:.8">(cotilleos)</span><span class="en">Celebrity gossip & city trivia</span></h2>
+    <details class="more"><summary>Obre els cotilleos <span>(7)</span></summary><div class="xg" id="goss"></div></details>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:15px;border:2px solid var(--green)}
+.chip b{font-weight:700}
+</style>
+<section id="menjar">
+  <div class="wrap reveal">
+    <h2>Has de tastar...<span class="en">You have to try...</span></h2>
+    <div class="chips" id="eat"></div>
+  </div>
+</section>
+
+<style>
+.cult{background:#14323f;color:#fff}
+.cult .xg div{background:rgba(255,255,255,.08)}
+.cult .xg p{color:#cfe0e8}
+.cult .big{color:var(--green)}
+</style>
+<section class="cult" id="cultura">
+  <div class="wrap reveal">
+    <h2>Cine, teatre i festa<span class="en">Movies, theatre & parties</span></h2>
+    <details class="more"><summary>Obre els plans <span>(9)</span></summary><div class="xg" id="cult"></div></details>
+  </div>
+</section>
+
+<style>
+.phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px}
+.flip{font:inherit;border:0;cursor:pointer;min-height:100px;border-radius:16px;padding:14px;background:var(--green);color:#10331f;text-align:center;transition:transform .35s,background .35s}
+.flip b{font-family:Syne,sans-serif;font-size:19px;display:block}
+.flip span{font-size:13px}
+.flip.on{background:var(--blue);color:#0f2f42;transform:rotate(-2deg) scale(1.03)}
+.flip:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.tips{margin:18px 0 0;padding-left:20px;color:var(--soft)}
+</style>
+<section id="frases">
+  <div class="wrap reveal">
+    <h2>Frases de supervivència<span class="en">Tap a tile: català → castellano → English</span></h2>
+    <div class="phr" id="phr"></div>
+    <ul class="tips">
+      <li>Entras en una tienda: "Bon dia!" (aunque sean las 13:00). Sales: "Adéu!".</li>
+      <li>"Merci" es tan de aquí como "gràcies". Nadie te mirará raro.</li>
+      <li>Si te contestan en catalán y no pillas nada: sonrisa y "perdona, en castellà?". Zero drama.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.quiz{background:var(--green);color:#10331f}
+.qbox{background:#fff;color:#14323f;border-radius:22px;padding:24px;max-width:640px}
+.qbox h3{font-size:22px;margin-bottom:14px}
+.opts{display:grid;gap:10px}
+.opts button{font:600 16px Inter,sans-serif;text-align:start;border:2px solid #cfe3ee;background:#f5fafd;color:#14323f;border-radius:14px;padding:12px 14px;min-height:48px;cursor:pointer}
+.opts button:hover,.opts button:focus-visible{border-color:var(--blue);outline:none}
+.opts button.ok{background:#e1f5d1;border-color:var(--deep)}.opts button.ko{background:#fde8e4;border-color:#e0442a}
+.qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;flex-wrap:wrap;font-size:14px;color:#4f6670}
+.qnext{font:700 15px Inter,sans-serif;background:#14323f;color:#fff;border:0;border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer}
+.qnext[hidden]{display:none}
+.res{font-family:Syne,sans-serif;font-size:28px;line-height:1.1;margin:6px 0 14px}
+</style>
+<section class="quiz" id="quiz">
+  <div class="wrap reveal">
+    <h2>Ja ets catalana?<span class="en">Are you Catalan yet? 6 quick questions</span></h2>
+    <div class="qbox" id="qbox" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.basics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:4px 32px}
+.basics div{padding:14px 0;border-bottom:2px dotted var(--line)}
+.basics>div>b{color:var(--deep)}
+
+.sub2{font-size:28px;margin:40px 0 16px}
+.mad{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.mad div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.mad i{font-style:normal;color:var(--soft)}
+.mad em{font-style:normal;color:var(--blue2);font-weight:700}
+.mad b{color:var(--deep)}
+.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:700 16px Inter,sans-serif;background:#fff;color:#14323f;border-radius:999px;padding:12px 20px;min-height:48px;margin-bottom:4px}
+.more summary::-webkit-details-marker{display:none}
+.more[open] summary{margin-bottom:18px}
+.more summary span{color:#4f6670;font-weight:600}
+.more summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+footer{background:var(--deep);color:#e4f6e8;padding:28px 0;font-size:15px;text-align:center}
+</style>
+<section>
+  <div class="wrap reveal">
+    <h2>El més bàsic<span class="en">The essentials</span></h2>
+    <div class="basics" id="basics"></div>
+    <h3 class="sub2">Traductor Madrid → BCN<span class="en">If you know Madrid, you already know Barcelona (sort of)</span></h3>
+    <div class="mad" id="mad"></div>
+  </div>
+</section>
+<style>
+.fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:20}
+.fab.off{transform:translateY(120px);opacity:0;pointer-events:none}
+.fab>button{width:56px;height:56px;padding:0;border:0;background:none;cursor:pointer;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .25s}
+.fab>button svg{width:100%;height:100%;display:block}
+.fab>button:hover{transform:rotate(-6deg)}
+.fab>button[aria-expanded=true]{transform:rotate(90deg)}
+.fab>button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.fab nav{position:absolute;right:0;bottom:68px;max-height:calc(100vh - 100px);overflow:auto;background:#fbf7ef;border:5px solid #5aaee0;border-radius:20px;padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(330px,calc(100vw - 28px));box-shadow:0 16px 40px rgba(20,50,63,.35);animation:pop .25s}
+.fab nav[hidden]{display:none}
+.fab nav a{color:#14323f;text-decoration:none;font:700 14px/1.2 Inter,sans-serif;padding:12px;border-radius:12px;min-height:56px;display:flex;align-items:center;background:#fff;border:2px solid #7ccc3c}
+.fab nav a:nth-child(4n+2),.fab nav a:nth-child(4n+3){border-color:#5aaee0}
+.fab nav a:hover,.fab nav a:focus-visible{background:#7ccc3c;outline:none}
+@media print{.fab{display:none}}
+</style>
+<div class="fab" id="fab">
+  <button type="button" id="fabbtn" aria-expanded="false" aria-controls="fabnav" aria-label="Obrir el menú"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="18" fill="#7ccc3c" stroke="#5aaee0" stroke-width="8"/><path d="M30 36 H70 M30 50 H70 M30 64 H70" stroke="#14323f" stroke-width="8" stroke-linecap="round"/></svg></button>
+  <nav id="fabnav" hidden aria-label="Menú">
+    <a href="#rapid">BCN en 5 minuts</a><a href="#nadal">Nadal</a><a href="#panot">El panot</a><a href="#llocs">Llocs</a><a href="#tafaneries">Tafaneries (cotilleos)</a><a href="#menjar">Menjar</a><a href="#cultura">Cine, teatre i festa</a><a href="#frases">Frases</a><a href="#quiz">Quiz</a>
+  </nav>
+</div>
+<footer>Bon Nadal de part del teu amic invisible. Endevina qui sóc! · Fet amb amor · Made with love</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=t=>esc(t).replace(/\[\[(.+?)\|(.+?)\]\]/g,'<button type="button" class="ca" data-en="$2">$1</button>');
+const $=id=>document.getElementById(id);
+
+const B='#5aaee0',G='#7ccc3c',D='#1f8a4c',C='#fbf7ef';
+const V=[[C,B,G,'ring'],[G,B,D,'fill'],[B,G,D,'fill'],[C,G,B,'ring'],[G,C,B,'ring'],[B,C,G,'ring']];
+const tile=(v,d)=>{const[bg,fr,fl,k]=V[v];const ring=k==='ring';const pet=[[50,33],[67,50],[50,67],[33,50]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${ring?13:16}" ${ring?`fill="none" stroke="${fl}" stroke-width="7"`:`fill="${fl}"`}/>`).join('');
+return `<svg viewBox="0 0 100 100" style="animation-delay:${d}s"><rect width="100" height="100" fill="${C}"/><rect x="4" y="4" width="92" height="92" fill="${bg}" stroke="${fr}" stroke-width="5"/><g class="pet" style="mix-blend-mode:multiply">${pet}</g><circle cx="50" cy="50" r="11" fill="none" stroke="${ring?fr:D}" stroke-width="7" style="mix-blend-mode:multiply"/><rect x="45" y="45" width="10" height="10" fill="${C}" transform="rotate(45 50 50)"/></svg>`};
+let h='';for(let i=0;i<120;i++){h+=tile((i*7+Math.floor(i/6))%6,(i%12)*0.05+Math.floor(i/12)*0.04)}
+$('floor').innerHTML=h;
+
+$('intro').innerHTML=T('El suelo de detrás es el de tu [[llibreta|notebook]]. Baja y descubre la ciudad que pisa.');
+
+const xmas=[
+ ['El Tió','Un tronco con cara y [[barretina|red Catalan cap]]. Se le da de comer todo diciembre, se le tapa con una mantita y en [[Nadal|Christmas]] se le pega con un palo cantando [["caga, tió!"|"poop, log!"]] para que suelte regalos. Sí, en serio.'],
+ ['El Caganer','En todos los [[pessebres|nativity scenes]] hay un señor agachado haciendo sus cosas, escondido en una esquina. Da buena suerte y "abona" la tierra. Los hay de futbolistas, políticos y famosos.'],
+ ['Sant Esteve · 26 dic','No es Boxing Day: aquí es festivo (en Madrid, laborable). Se comen [[canelons|cannelloni]] hechos con la carne que sobró del caldo de Navidad. Zero waste since forever.'],
+ ['A taula!','El 25: [[escudella i carn d\'olla|Christmas meat & pasta stew]], el primo catalán del cocido madrileño, con [[galets|giant pasta shells]]. Luego [[torrons|nougat]], [[neules|rolled wafers]] y cava. [[Bon profit!|Enjoy your meal!]]'],
+ ['Els Llums de Sant Pau','El recinto modernista de Sant Pau se llena de luces y proyecciones de El Principito hasta el 10 de enero. Precioso de noche.'],
+ ['Cap d\'Any','Las 12 uvas en la fiesta gratis de la avinguda Maria Cristina, entre plaça Espanya y la Font Màgica: música, fuegos y drones de 23:50 a 00:10. Esa noche el metro no cierra.'],
+ ['Reis','Aquí también vienen los Reyes: cabalgata el 5 de enero, y llegan en barco al puerto. Y se come [[tortell de Reis|King cake]], el roscón de aquí, con haba y sorpresa.'],
+ ['Corre, que s\'acaba!','Mercados de Navidad hasta el 23 de diciembre, de 10 a 21 h: la Fira de Santa Llúcia, frente a la Catedral (desde 1786!), y la Fira de Nadal de la Sagrada Família (ahí busca la miel de Set Cases ;) ). Tiós, caganers, turrones y churros.']
+];
+const days=[
+ ['24 · Nit de Nadal','Cena en familia y, en muchas casas, el Tió "caga" esa noche o el 25 por la mañana.'],
+ ['25 · Nadal','El gran día: [[escudella|Christmas soup]] con [[galets|giant pasta shells]], después la [[carn d\'olla|boiled meats]] y a veces [[pollastre farcit|stuffed chicken]]. Comida larguísima.'],
+ ['26 · Sant Esteve','[[Canelons|cannelloni]] con la carne que sobró del 25. Festivo en Catalunya.'],
+ ['Postres','[[Torrons|nougat]] (el de crema cremada es muy de aquí), [[neules|rolled wafers]] para mojar en cava, y polvorones como en todas partes.'],
+ ['31 · Cap d\'Any','Doce uvas con las campanadas y cava. Ropa interior roja opcional.'],
+ ['6 · Reis','[[Tortell de Reis|King cake]]: a quien le toca el haba, paga el tortell del año que viene.']
+];
+$('days').innerHTML=days.map(([a,b])=>`<div class="day"><b>${esc(a)}</b><span>${T(b)}</span></div>`).join('');
+$('xmas').innerHTML=xmas.map(([a,b])=>`<div><span class="big">${esc(a)}</span><p>${T(b)}</p></div>`).join('');
+
+/* g = guiri però val la pena, l = com una local */
+const zones=[
+ ['Gòtic i Born',[
+  ['g','Catedral','Gótica, preciosa, y con trece ocas viviendo en el claustro. Sí, ocas.'],
+  ['l','El Petó','"El Beso": mural hecho con miles de fotos de la gente. De cerca, fotos; de lejos, un [[petó|kiss]]. Plaça d\'Isidre Nonell.'],
+  ['l','Barcino romana','Detrás de la Catedral siguen las torres y la [[muralla|city wall]] romanas. Y en un patio de [[carrer del Paradís|Paradise St.]] hay columnas de un templo romano. Hidden gem.'],
+  ['l','L\'ou com balla','Por Corpus (finales de mayo o junio), en el claustro de la Catedral ponen un huevo a "bailar" sobre el chorro de la fuente. Tradición desde 1637.'],
+  ['g','Pl. Sant Jaume i c. Ferran','Ayuntamiento y Generalitat cara a cara. Baja por el carrer Ferran hasta la Rambla.'],
+  ['g','Plaça Reial','Palmeras, farolas de un Gaudí jovencito y ambiente de noche. Dicen que está hermanada con la plaza Garibaldi de la Ciudad de México. Faltan los mariachis, güey ;P'],
+  ['g','Santa Maria del Mar','La iglesia más bonita por dentro: gótico catalán puro, la "catedral del mar".'],
+  ['l','Ruïnes del Born','En el antiguo mercado del Born, al excavar aparecieron calles enteras de 1714. Las dejaron a la vista: El Born Centre de Cultura i Memòria.'],
+  ['g','Estació de França','La estación más bonita de la ciudad. Entra aunque no vayas a ningún sitio.'],
+  ['g','Palau de la Música','Modernismo a tope. Si puedes, ve a un concierto, no solo de visita.'],
+  ['l','Antic Teatre','Al lado del Palau: bar con patio-jardín y mini teatro. Muy de locales, sobre todo en primavera.'],
+  ['l','Tlaxcal','Mexicano del Born que recomiendo fuerte. Tacos al pastor, ¡órale!'],
+  ['g','La Xampanyeria','Cava y bocadillos de pie, cerca del puerto. Guiri a tope, pero todo el mundo va.']
+ ]],
+ ['Rambla i Raval',[
+  ['g','La Rambla','Ahora en obras, pero la están dejando preciosa. Busca el mosaico de Miró en el suelo, junto al Liceu.'],
+  ['g','Cafè de l\'Òpera','Delante del Liceu, desde 1929. Tomarte un café aquí es viajar en el tiempo.'],
+  ['l','El gat de Botero','Un gato gordo de bronce en la Rambla del Raval. Foto obligatoria. Su primo, el caballo de Botero, te espera en la T2 del aeropuerto: es el punto de encuentro de toda la vida.'],
+  ['l','El Pachuco','Taquería del Raval, pequeña y siempre llena. Se come riquísimo. Lleva efectivo.'],
+  ['g','Churros de Petritxol','En el carrer Petritxol, las granjas de toda la vida: [[xocolata desfeta|thick hot chocolate]] con churros. San Ginés vibes.'],
+  ['l','CCCB','El museo que siempre sorprende: expos de cultura contemporánea muy top.']
+ ]],
+ ['Eixample',[
+  ['g','Passeig de Gràcia','Casa Batlló, la Pedrera y, un poco más arriba, la Casa de les Punxes (la de los pinchos, parece un castillo).'],
+  ['l','La Pedrera desde arriba','Sube a la terraza del hotel H10 Casa Mimosa (pide algo, claro) y verás las [[golfes|attic]] y las chimeneas-guerrero de la Pedrera, la Casa Milà de Gaudí.'],
+  ['l','Servei Estació','Tienda de la calle Aragó: entra como clienta, sal a su patio interior y verás la parte de atrás de la Casa Batlló.'],
+  ['l','La cadira de Tàpies','En la misma calle Aragó, encima de la Fundació Tàpies, hay una nube gigante de alambre con una silla. Mira arriba.'],
+  ['g','Sagrada Família','Obvio. Por dentro es un bosque de luz de colores. Tickets online only.'],
+  ['l','Sagradas Tapas','En la avinguda Gaudí. Parece de guiris, pero vamos los de aquí.'],
+  ['l','Bar Olimpo','En mi barrio, la Sagrada Família: para un vermut rico.'],
+  ['l','Delirium','Bar de barrio en la Sagrada Família, BBB (bueno, bonito y barato). Con la bebida te ponen olivas o cacahuetes, y por la mañana, con el café, una mini [[torrija|Spanish French toast]]. ¡Como en Madrid!'],
+  ['l','La Cabaña','Carrer Castillejos esquina Provença: para mí, la mejor tortilla de patatas de Barcelona. Sí, mejor que las de Madrid.'],
+  ['l','Antiga Fàbrica Damm','La antigua fábrica de la Estrella, modernista por dentro. Suelen hacer eventos, conciertos y catas: mira la agenda.'],
+  ['l','Bola Vuit','Bar de billar en el carrer Dos de Maig, cerca de la Antiga Fàbrica Damm. Plan perfecto: concierto en la Damm y luego unas partidas de [[bola vuit|eight ball]].'],
+  ['l','Bar Morryssom','Calle Girona, al lado del Cinemes Girona. No es fancy, pero es guay: tapas y menú de toda la vida.']
+ ]],
+ ['Gràcia',[
+  ['l','Explora Gràcia!','Era un pueblo independiente hasta 1897 y aún lo parece. Mi tip: piérdete sin mapa, plaza a plaza. Gràcia no tiene fin: cada vez que vas descubres algo nuevo, y hay muchísimas cosas [[xulíssimes|super cool]]: bares, tienditas, cines, vermuts. Es el barrio de las Letras de aquí, pero con más plazas.'],
+  ['l','Plaça del Diamant','Preciosa y con mucha historia: lee "La plaça del Diamant" de Mercè Rodoreda. Debajo hay un refugio antiaéreo de la Guerra Civil que se puede visitar.'],
+  ['l','Plaça d\'Anna Frank','Una plaza pequeñita dedicada a Anna Frank, para un momento de calma.'],
+  ['g','Casa Vicens','La primera casa de Gaudí, roja y verde por fuera. Muy diferente a todo lo demás.'],
+  ['l','La Nena','Granja-chocolatería al lado de la plaça de la Revolució: chocolate a la taza, pasteles caseros y juegos de mesa. Merienda perfecta de invierno.'],
+  ['l','Fame','Sí, estamos en Catalunya, pero da igual: la mejor empanada gallega de Barcelona está en Gràcia. Se come fría, como debe ser.'],
+  ['l','Cafè Adonis 1940','En Bailèn: aire retro de los 40, comida buena y copas por la noche.'],
+  ['g','Park Güell','Clásico guiri, pero el banco de trencadís y las vistas lo valen. Reserva antes.']
+ ]],
+ ['Montjuïc',[
+  ['l','Sube en bus','En plaça Espanya coge el bus normal (el 150) y te sube hasta el castillo. Sin teleférico.'],
+  ['l','Truco de Las Arenas','No pagues el ascensor de fuera: entra al centro comercial y sube gratis por las escaleras mecánicas o el ascensor de dentro. Vistas a plaça Espanya.'],
+  ['g','Castell de Montjuïc','Fortaleza con vistas al puerto y al mar. Ideal al atardecer.'],
+  ['g','MNAC','El Museu Nacional: frescos románicos alucinantes. Y su restaurante y terraza tienen de las mejores vistas.'],
+  ['g','Museus','Miró, CaixaForum, Poble Espanyol... Busca en cada uno su detalle raro. En el MNAC, por ejemplo, Cristos románicos con cara de no haber dormido.']
+ ]],
+ ['Clot, Sant Martí i Nou Barris',[
+  ['l','Bodega Sopena','En la plaça del Mercat del Clot: vermut, vino a granel, conservas. Barcelona sin guiris.'],
+  ['l','Carrer del Clot i Rogent','Calles de barrio para pasear y tomar algo, llenas de sitios.'],
+  ['l','Els Encants Vells','Mercado de pulgas en Glòries, bajo un techo de espejos gigante. Encuentras de todo.'],
+  ['l','Disseny Hub','El museo del diseño, en Glòries. Y desde aquí, a Poblenou: diseño, fábricas reconvertidas y mar.'],
+  ['l','Xurreria Alpuente','Junto al TNC y L\'Auditori: churros y porras como las de Madrid. El churrero es viral en TikTok.'],
+  ['l','La Esquinica','En Vilapicina. La meca de las [[braves|spicy potatoes]]. No reservan: go early. Vale MUCHO la pena.']
+ ]],
+ ['Vistes i mar',[
+  ['g','Tibidabo','Las mejores vistas de la ciudad. En verano, el parque de atracciones, si te van las emociones fuertes. Qué miedo!'],
+  ['l','Mirablau','En la plaça del Doctor Andreu, al pie del funicular del Tibidabo: bar con toda Barcelona a tus pies. Ve antes de la puesta de sol y pilla mesa en la ventana.'],
+  ['g','Búnquers del Carmel','Antes no iba nadie... ahora va todo el mundo. Sorry! Pero el atardecer sigue siendo brutal.'],
+  ['g','Corte Inglés pl. Catalunya','Medio guiri: sube a la última planta a comer o tomar algo. Vistas impresionantes.'],
+  ['l','Zity Bar del Novotel','Planta 19 del Novotel de Diagonal 201. Casi nadie sabe que se puede subir. Un cóctel y las vistas son tuyas.'],
+  ['g','Barceloneta','Lo que Madrid no tiene: [[mar|sea]]. Paseo, playa y bombas. Pregunta por La Raspa. Y busca el puesto de miel de Set Cases, que está aquí todo el año (en Navidad se muda a la Fira de la Sagrada Família).'],
+  ['l','Bici per la costa','Coge una bici y recorre el paseo marítimo de la Barceloneta al Fòrum. Incluso en invierno.'],
+  ['g','Arc de Triomf i Ciutadella','Foto en el arco y luego al parque a leer un libro. Más plan de primavera-verano.'],
+  ['g','Passeig de Sant Joan','Súbelo andando desde el Arc. Para en la Granja Petitbo (n.º 82): parece de guiris, pero se come muy bien y a los locales también nos mola.']
+ ]]
+];
+const NOMAP=new Set(['Explora Gràcia!','Museus','Bici per la costa','Sube en bus']);
+const MQ={'Truco de Las Arenas':'Arenas de Barcelona','L\'ou com balla':'Catedral de Barcelona','La Pedrera desde arriba':'H10 Casa Mimosa','La cadira de Tàpies':'Fundació Antoni Tàpies','Zity Bar del Novotel':'Novotel Barcelona City','Barcino romana':'Muralla romana Plaça Ramon Berenguer','Pl. Sant Jaume i c. Ferran':'Plaça Sant Jaume','Ruïnes del Born':'El Born Centre de Cultura i Memòria','El gat de Botero':'Gat de Botero Rambla del Raval','Churros de Petritxol':'Carrer de Petritxol','La Xampanyeria':'Can Paixano La Xampanyeria','El Petó':'El món neix en cada besada','Carrer del Clot i Rogent':'Carrer del Clot','Corte Inglés pl. Catalunya':'El Corte Inglés Plaça Catalunya','Bola Vuit':'Bola Vuit billar Dos de Maig','Delirium':'Delirium bar Sagrada Família','La Cabaña':'La Cabaña Castillejos Provença','Bar Olimpo':'Bar Olimpo Sagrada Família','Passeig de Sant Joan':'Granja Petitbo','Arc de Triomf i Ciutadella':'Arc de Triomf','Barceloneta':'Platja de la Barceloneta','El mural de Keith Haring':'Keith Haring mural MACBA'};
+const map=n=>NOMAP.has(n)?'':`<a class="go" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((MQ[n]||n)+' Barcelona')}" target="_blank" rel="noopener">Com arribar →</a>`;
+const S=new Set(['La Pedrera desde arriba','Servei Estació','Truco de Las Arenas','Zity Bar del Novotel']);
+$('zones').innerHTML=zones.map(([z,ps])=>`<details class="zone"><summary><h3>${esc(z)}</h3><span class="n">${ps.length} llocs</span></summary><div class="cards">${ps.map(([t,n,d])=>`<article class="pl" data-t="${t}"><span class="tag ${S.has(n)?'s':t}">${t==='g'?'Guiri però val la pena':S.has(n)?'Secret':'Tip local'}</span><b>${esc(n)}</b><p>${T(d)}</p>${map(n)}</article>`).join('')}</div></details>`).join('');
+const fb=document.querySelectorAll('.filters button');
+fb.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;fb.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.pl').forEach(p=>p.hidden=!(f==='all'||p.dataset.t===f));document.querySelectorAll('.zone').forEach(z=>{const k=z.querySelectorAll('.pl:not([hidden])').length;z.hidden=!k;z.querySelector('.n').textContent=k+' llocs'})}));
+
+$('panlead').innerHTML=T('El [[panot|cement pavement tile]] es la baldosa de cemento de las aceras: 20×20 cm y millones de metros cuadrados por toda la ciudad. En 1906 el Ayuntamiento eligió cinco modelos para acabar con el barro de las calles, y hoy hay unos 20 diseños distintos. Juega a encontrarlos:');
+const g='#c9c3b8',k='#a79f93';
+const pans=[
+ ['La flor','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="'+g+'"/><g fill="'+k+'"><ellipse cx="50" cy="32" rx="11" ry="17"/><ellipse cx="50" cy="68" rx="11" ry="17"/><ellipse cx="32" cy="50" rx="17" ry="11"/><ellipse cx="68" cy="50" rx="17" ry="11"/></g><circle cx="50" cy="50" r="7" fill="'+g+'" stroke="'+k+'" stroke-width="2"/></svg>','La [[Flor de Barcelona|Barcelona flower]], la de tu libreta y el símbolo de la ciudad. La leyenda dice que la dibujó Puig i Cadafalch para la Casa Amatller (una flor de [[ametller|almond tree]], por el apellido); los historiadores dicen que no está demostrado. Misterio.'],
+ ['Les quatre pastilles','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="'+g+'"/><g fill="'+k+'"><rect x="8" y="8" width="38" height="38" rx="3"/><rect x="54" y="8" width="38" height="38" rx="3"/><rect x="8" y="54" width="38" height="38" rx="3"/><rect x="54" y="54" width="38" height="38" rx="3"/></g></svg>','La [[rajola de xocolata|chocolate bar tile]]: cuatro cuadrados. Es la que más metros ocupa, aunque nadie le hace fotos.'],
+ ['Els cercles','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="'+g+'"/><g fill="none" stroke="'+k+'" stroke-width="5"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="10"/></g></svg>','Los de 1906 menos famosos: círculos concéntricos, cuatro pastillas con círculos... Entre Aribau y Diputació aún conviven varios. Ve a cazarlos.'],
+ ['El de Gaudí','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#8fb3a8"/><polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="#a9c9bf" stroke="#5f8a7e" stroke-width="3"/><path d="M50 50 m0 -4 a4 4 0 1 1 -4 4 a8 8 0 1 1 8 -8 a12 12 0 1 1 -12 12" fill="none" stroke="#3f6b60" stroke-width="3"/><path d="M30 30 l4 8 l8 1 l-6 5 l2 8 l-8 -4 l-7 4 l2 -8 l-6 -5 l8 -1z" fill="#3f6b60"/></svg>','Solo en el Passeig de Gràcia: hexagonal y verde mar, con un pulpo, una caracola y una estrella de mar. Es el fondo del Mediterráneo. Gaudí lo diseñó para la Casa Batlló.'],
+ ['El de la Diagonal','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="'+g+'"/><path d="M50 12 C70 30 72 60 50 88 C28 60 30 30 50 12z" fill="'+k+'"/><path d="M50 18 V84 M50 40 L64 30 M50 55 L36 45 M50 68 L62 60" stroke="'+g+'" stroke-width="3"/></svg>','El más nuevo (2015): inspirado en la hoja del plátano, el árbol de las calles de Barcelona.'],
+ ['La Rambla','<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#d9d3c7"/><path d="M0 25 Q25 10 50 25 T100 25 M0 50 Q25 35 50 50 T100 50 M0 75 Q25 60 50 75 T100 75" fill="none" stroke="#8a8174" stroke-width="7"/></svg>','No es panot: son las famosas olas de la Rambla. Caminas sobre el mar antes de llegar al puerto.']
+];
+$('pg').innerHTML=pans.map(([a,svg,b])=>`<div class="pt">${svg}<div><b>${esc(a)}</b><p>${T(b)}</p></div></div>`).join('');
+const goss=[
+ ['La fuente de Shakira','En 2010, grabando el vídeo de "Loca", Shakira se metió a bailar con fans en la fuente del Pla de Palau. El Ayuntamiento no se rió: acabó en multa.'],
+ ['Woody Allen, clarinete en mano','Mientras rodaba "Vicky Cristina Barcelona" vivió en la ciudad y se subía a tocar jazz con su banda en el Hotel Casa Fuster, en los Jardinets de Gràcia.'],
+ ['U2 en el W','El hotel con forma de vela de la Barceloneta: ahí se alojó U2 cuando tocó en la ciudad.'],
+ ['Las Arenas era una plaza de toros','Ahora es un centro comercial. ¿Por qué? Porque aquí los toros, nanai: en Catalunya ya no hay corridas.'],
+ ['Barcelona 92','Los Juegos Olímpicos de 1992 cambiaron la ciudad para siempre: Barcelona se abrió al mar, nacieron las playas que conoces y la Vila Olímpica. Y el himno «Barcelona» de Freddie Mercury y Montserrat Caballé iba a sonar en directo... pero Freddie murió en 1991 y no llegó a cantarlo. Snif. Escúchala antes de ir a Montjuïc.'],
+ ['El mural de Keith Haring','En 1989 Keith Haring pintó en el Raval «Todos juntos podemos parar el sida». En 1992 lo tiraron con las reformas de la ciudad, pero el MACBA lo había calcado trazo a trazo y en 2014 lo volvió a pintar. Hoy está en una pared junto al MACBA.'],
+ ['Rambla ≠ Rambla de Catalunya','La Rambla baja de plaça Catalunya al puerto (la turística). La Rambla de Catalunya sube hacia la Diagonal, paralela a Passeig de Gràcia: tranquila y con terrazas. Todo el mundo las confunde.']
+];
+$('goss').innerHTML=goss.map(([a,b])=>`<div><span class="big">${esc(a)}</span><p>${T(b)}</p>${a==='El mural de Keith Haring'?'<a class="go" href="https://www.google.com/maps/search/?api=1&query=Keith+Haring+mural+MACBA+Barcelona" target="_blank" rel="noopener">Com arribar →</a>':''}${a==='Barcelona 92'?'<a class="go" href="https://www.youtube.com/results?search_query=Freddie+Mercury+Montserrat+Caball%C3%A9+Barcelona" target="_blank" rel="noopener">Escolta «Barcelona» →</a>':''}</div>`).join('');
+
+const eat=[['Pa amb tomàquet','bread rubbed with tomato · religión'],['Bomba','el bocata de calamares de aquí'],['Calçots','grilled spring onions + romesco · ene-mar'],['Escudella','el cocido catalán'],['Canelons','de verdad, el 26'],['Crema catalana','like crème brûlée, but older'],['Fuet','embutido de bolsillo'],['Botifarra amb mongetes','sausage & white beans'],['Tortell de Reis','el roscón de aquí'],['Xocolata desfeta','con churros, en Petritxol'],['Vermut','sábado o domingo, a mediodía'],['Cava','Catalan bubbles'],['Estrella Damm','la cerveza de aquí'],['Xuixo','crema + azúcar + Girona = love'],['D\'hivern: calçotada','a partir de enero, con babero'],['D\'hivern: sopa de galets','la sopa de pasta gigante'],['D\'hivern: castanyes','castañas calientes en cucurucho por la calle']];
+$('eat').innerHTML=eat.map(([a,b])=>`<span class="chip"><b>${esc(a)}</b> · ${esc(b)}</span>`).join('');
+
+const cult=[
+ ['Cinemes Girona','Cine en versión original, como los Verdi de Gràcia pero muuuy de barrio. Y al lado, el Morryssom para la caña de antes.'],
+ ['Phenomena','Un cine para frikis del cine: clásicos, cine de culto y maratones, con pantalla y sonido brutales, y su propio bar. Ojo: no hay asientos numerados, llega pronto.'],
+ ['Teatre a Barcelona','Hay muchísimo teatro: el Goya, el Borràs, el Romea... y la Villarroel, especial porque el escenario está en el centro.'],
+ ['Cinemes Texas','En Gràcia: cine en versión original y ahora también teatro.'],
+ ['Festa Major de Gràcia','En agosto, cada calle de Gràcia se decora con un tema hecho a mano por los vecinos, y compiten entre ellas. Conciertos hasta tarde. Imprescindible.'],
+ ['Festa Major de Sants','Justo después de la de Gràcia, también en agosto: calles decoradas, verbenas y mucho barrio.'],
+ ['Festes de barri','Cada barrio tiene su fiesta mayor, con [[correfoc|fire run with devils]], [[castells|human towers]] y [[gegants|giant figures]]. Busca la del tuyo.'],
+ ['Castellers','Torres humanas de hasta 10 pisos, Patrimonio de la Humanidad. Abajo, la [[pinya|the base crowd]] aguanta; arriba sube un niño o una niña, la [[enxaneta|the kid on top]], y levanta la mano: torre hecha. Lema: [[força, equilibri, valor i seny|strength, balance, courage & common sense]]. Para verlos: la Mercè (septiembre) en plaça Sant Jaume y cualquier fiesta mayor. Y muchos barrios tienen su colla: puedes apuntarte! De aquí viene la expresión [[fer pinya|to stick together]]: hacer piña, todos juntos, muy del carácter catalán.'],
+ ['El Barça','Si te gusta el fútbol, ve al Barça. Y si puedes, al Barça Femení: está bien chido, güey!']
+];
+$('cult').innerHTML=cult.map(([a,b])=>`<div><span class="big">${esc(a)}</span><p>${T(b)}</p></div>`).join('');
+
+const phr=[['Bon dia!','¡Buenos días!','Good morning!'],['Gràcies / Merci','Gracias','Thanks'],['Si us plau','Por favor','Please'],['Una canya, si us plau','Una caña, por favor','A small beer, please'],['Quin fred!','¡Qué frío!','So cold!'],['Ostres!','¡Anda! ¡Ostras!','Wow! / Oh my!'],['Bon profit!','¡Que aproveche!','Enjoy your meal!'],['Som-hi!','¡Vamos!','Let\'s go!'],['Fins aviat','Hasta pronto','See you soon'],['No ho sé','No lo sé','I don\'t know'],['Molt bé!','¡Muy bien!','Great!'],['Bon Nadal!','¡Feliz Navidad!','Merry Christmas!']];
+const L=['català','castellano','English'];
+$('phr').innerHTML=phr.map((p,i)=>`<button type="button" class="flip" data-i="${i}" data-s="0"><b>${esc(p[0])}</b><span>català</span></button>`).join('');
+$('phr').addEventListener('click',e=>{const b=e.target.closest('.flip');if(!b)return;const n=(+b.dataset.s+1)%3;b.dataset.s=n;b.classList.toggle('on',n>0);b.innerHTML=`<b>${esc(phr[b.dataset.i][n])}</b><span>${L[n]}</span>`});
+
+const basics=[
+ ['Com són els catalans','Ellos mismos dicen que tienen [[seny i rauxa|common sense & sudden madness]]: muy sensatos todo el año... hasta que llega una fiesta y corren entre fuego o montan torres humanas.'],
+ ['Idioma','Catalán y castellano conviven. Un [[bon dia|good morning]] y un [[gràcies|thanks]] abren todas las puertas. And everyone gets English.'],
+ ['Mar i muntanya','Lo que Madrid no tiene: [[mar|sea]]. La ciudad baja hacia él; si subes vas a la [[muntanya|mountain]]. Así te orientas.'],
+ ['Metro','Como vas a vivir aquí, hazte la [[T-usual|monthly unlimited pass]]: viajes ilimitados durante 30 días en metro, bus y tren dentro de la zona, y es personal. Para visitas sueltas está la T-casual, de 10 viajes. Cierra hacia medianoche entre semana, más tarde los viernes y toda la noche los sábados.'],
+ ['Compte!','[[Compte|watch out]] con el bolso en la Rambla y en el metro. Mochila delante, móvil guardado.'],
+ ['Horaris','Se come y se cena un poco antes que en Madrid. Y la tapa no viene gratis con la caña, sorry... salvo en el Delirium ;)'],
+ ['Quedar','En Madrid se queda en Sol; aquí, en [[plaça Catalunya|Catalonia Square]], el Sol de Barcelona.']
+];
+$('basics').innerHTML=basics.map(([a,b])=>`<div><b>${esc(a)}.</b> ${T(b)}</div>`).join('');
+
+const mad=[['Sol','plaça Catalunya'],['Gran Vía','Passeig de Gràcia'],['Barrio de las Letras','Gràcia'],['Malasaña','el Born'],['Lavapiés','el Raval'],['Chamberí / Salamanca','l\'Eixample'],['El Retiro','la Ciutadella'],['Atardecer en el Templo de Debod','Búnquers del Carmel'],['San Ginés','carrer Petritxol'],['Bocata de calamares','bomba'],['Cocido','escudella'],['La playa de Madrid','la Barceloneta (¡esta sí existe!)']];
+$('mad').innerHTML=mad.map(([a,b])=>`<div><i>${esc(a)}</i><em>→</em><b>${esc(b)}</b></div>`).join('');
+const Q=[
+ ['¿Qué se come el 26 de diciembre?',['Canelons','Roscón','Cocido'],0],
+ ['Te dicen "Som-hi!". ¿Qué quieren?',['Despedirse','Que os pongáis en marcha','La cuenta'],1],
+ ['¿Qué hace el Tió en Navidad?',['Canta villancicos','"Caga" regalos','Trae carbón'],1],
+ ['Entras en la panadería a las 13:00. Dices...',['Bona nit','Bon dia!','Adéu'],1],
+ ['¿Dónde se esconde el Caganer?',['En el árbol','En el belén','En el roscón'],1],
+ ['Quieres una caña. Pides...',['Una canya, si us plau','Un tallat','Una bomba'],0]
+];
+const R=['Nivel: guiri con libreta. Tranquila, la libreta ayuda.','Nivel: vermut en el Clot. Vas molt bé.','Nivel: catalana de Gràcia. Ostres, quin nivell!'];
+let qi=0,sc=0;
+const qb=$('qbox');
+const draw=()=>{if(qi>=Q.length){const lv=sc<3?0:sc<5?1:2;qb.innerHTML=`<p>${sc} / ${Q.length}</p><div class="res">${esc(R[lv])}</div><button type="button" class="qnext" id="qr">Tornar a jugar</button>`;return}
+const[q,o]=Q[qi];qb.innerHTML=`<h3>${esc(q)}</h3><div class="opts">${o.map((x,i)=>`<button type="button" data-i="${i}">${esc(x)}</button>`).join('')}</div><div class="qfoot"><span>${qi+1} / ${Q.length}</span><button type="button" class="qnext" id="qn" hidden>Següent →</button></div>`};
+qb.addEventListener('click',e=>{const b=e.target.closest('.opts button');
+ if(b&&!qb.dataset.done){const ok=+b.dataset.i===Q[qi][2];if(ok)sc++;qb.querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(i===Q[qi][2])x.classList.add('ok')});if(!ok)b.classList.add('ko');qb.dataset.done='1';$('qn').hidden=false;return}
+ if(e.target.id==='qn'){qi++;delete qb.dataset.done;draw()}
+ if(e.target.id==='qr'){qi=0;sc=0;draw()}});
+draw();
+
+{const b=$('fabbtn'),n=$('fabnav'),FL=b.innerHTML,CL='<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="18" fill="#5aaee0" stroke="#7ccc3c" stroke-width="8"/><path d="M34 34 L66 66 M66 34 L34 66" stroke="#14323f" stroke-width="8" stroke-linecap="round"/></svg>';b.addEventListener('click',()=>{const o=n.hidden;n.hidden=!o;b.setAttribute('aria-expanded',o);b.innerHTML=o?CL:FL;b.setAttribute('aria-label',o?'Tancar el menú':'Obrir el menú')});n.addEventListener('click',e=>{if(e.target.closest('a')){n.hidden=true;b.setAttribute('aria-expanded','false');b.innerHTML=FL;b.setAttribute('aria-label','Obrir el menú')}});}
+document.addEventListener('click',e=>{const c=e.target.closest('.ca');document.querySelectorAll('.ca.show').forEach(x=>{if(x!==c)x.classList.remove('show')});if(c)c.classList.toggle('show')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
